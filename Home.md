@@ -4,8 +4,9 @@
 
 ### Resumo
 
-- quando fizer uma feature nova, ex: pagina. adicione `tag`: `x.2.0`
-- quando fizer uma alteração pequena, ex: atualização da pagina. adicione `tag`: `x.y.1`
+- Isso só server para a `main`, não use `tag`em outras branches
+- Quando terminar uma feature nova, ex: pagina. adicione `tag`: `x.2.0`
+- Quando fizer uma alteração pequena, ex: atualização da pagina ou bug. adicione `tag`: `x.y.1`
 - **NÃO** lance a `1.0.0` 
 
 ***
